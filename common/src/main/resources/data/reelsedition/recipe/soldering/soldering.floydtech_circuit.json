@@ -1,0 +1,53 @@
+{
+  "type": "hbm:soldering",
+  "duration": 900,
+  "order": 1017,
+  "power": 75000,
+  "input_fluids": [
+    {
+      "type": "reelsedition:fent_schrabatic",
+      "amount": 750
+    }
+  ],
+  "input_items": [
+    {
+      "count": 6,
+      "ingredient": "hbm:circuit_bismoid"
+    },
+    {
+      "count": 3,
+      "ingredient": "hbm:circuit_quantum"
+    },
+    {
+      "count": 1,
+      "ingredient": "hbm:circuit_controller_advanced"
+    }
+  ],
+  "pcb": [
+    {
+      "count": 64,
+      "ingredient": "hbm:circuit_pcb"
+    },
+    {
+      "count": 6,
+      "ingredient": "#c:ingots/euphemium"
+    },
+    {
+      "count": 4,
+      "ingredient": "hbm:plate_euphemium"
+    }
+  ],
+  "solder": [
+    {
+      "count": 8,
+      "ingredient": "#c:ingots/schrabidium"
+    },
+    {
+      "count": 64,
+      "ingredient": "reelsedition:fent_laced_copper_wire"
+    }
+  ],
+  "output_items": [
+    "reelsedition:floydtech_circuit"
+  ]
+}

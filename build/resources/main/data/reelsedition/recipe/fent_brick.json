@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "   ",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "reelsedition:fent_powder"
+  },
+  "result": {
+    "id": "reelsedition:fent_brick",
+    "count": 1
+  }
+}

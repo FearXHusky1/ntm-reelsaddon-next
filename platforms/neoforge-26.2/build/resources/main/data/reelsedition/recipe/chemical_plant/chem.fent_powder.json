@@ -1,0 +1,40 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 600,
+  "order": 1005,
+  "power": 30000,
+  "input_items": [
+    {
+      "count": 8,
+      "ingredient": "hbm:bottle_mercury"
+    },
+    {
+      "count": 4,
+      "ingredient": "#c:ingots/arsenic"
+    },
+    {
+      "count": 4,
+      "ingredient": "#c:dusts/iodine"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "reelsedition:fentanyl_crude",
+      "amount": 200
+    },
+    {
+      "type": "hbm:xylene",
+      "amount": 100
+    },
+    {
+      "type": "hbm:sulfuric_acid",
+      "amount": 100
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "reelsedition:fent_powder"
+    }
+  ]
+}

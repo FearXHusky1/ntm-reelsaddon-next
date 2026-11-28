@@ -1,0 +1,22 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 1200,
+  "order": 1011,
+  "power": 100000,
+  "input_fluids": [
+    {
+      "type": "reelsedition:fent_radioactive",
+      "amount": 1000
+    },
+    {
+      "type": "hbm:schrabidic",
+      "amount": 1000
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:fent_schrabatic",
+      "amount": 100
+    }
+  ]
+}

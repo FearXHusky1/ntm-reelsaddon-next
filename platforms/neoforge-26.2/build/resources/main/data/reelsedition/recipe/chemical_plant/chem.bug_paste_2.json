@@ -1,0 +1,18 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 60,
+  "order": 1007,
+  "power": 15000,
+  "input_fluids": [
+    {
+      "type": "reelsedition:bug_paste",
+      "amount": 10
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "reelsedition:bug"
+    }
+  ]
+}

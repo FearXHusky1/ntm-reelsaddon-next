@@ -1,0 +1,24 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 60,
+  "order": 1006,
+  "power": 15000,
+  "input_items": [
+    {
+      "count": 1,
+      "ingredient": "hbm:glyphid_meat"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 10
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:bug_paste",
+      "amount": 100
+    }
+  ]
+}

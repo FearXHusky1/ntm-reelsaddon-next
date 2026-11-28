@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "reelsedition:block/fent_reactor"
+    },
+    "facing=east": {
+      "model": "reelsedition:block/fent_reactor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "reelsedition:block/fent_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reelsedition:block/fent_reactor",
+      "y": 270
+    }
+  }
+}

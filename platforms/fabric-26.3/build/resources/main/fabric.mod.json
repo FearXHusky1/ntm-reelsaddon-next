@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "reelsedition",
+  "version": "1.0.0+mc26.3",
+  "name": "Instagram Reels Edition",
+  "description": "The greatest NTM addon of all time, ported to 26.2 and 26.3.",
+  "authors": ["Gommer, FearXHusky1"],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.reelsedition.fabric.ReelsFabric"],
+    "client": ["com.reelsedition.fabric.client.ReelsFabricClient"],
+    "hbm:addon": ["com.reelsedition.ReelsEdition"]
+  },
+  "depends": {
+    "minecraft": "~26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.166.2+26.3",
+    "hbm": ">=1.0.5"
+  }
+}

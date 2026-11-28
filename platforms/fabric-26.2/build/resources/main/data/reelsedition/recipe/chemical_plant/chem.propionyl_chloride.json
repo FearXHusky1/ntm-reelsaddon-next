@@ -1,0 +1,28 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 300,
+  "order": 1003,
+  "power": 10000,
+  "input_items": [
+    {
+      "count": 1,
+      "ingredient": "#c:ingots/white_phosphorus"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:ethanol",
+      "amount": 250
+    },
+    {
+      "type": "hbm:chlorine",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:propionyl_chloride",
+      "amount": 250
+    }
+  ]
+}

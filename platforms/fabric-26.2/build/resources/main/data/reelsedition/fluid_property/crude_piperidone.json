@@ -1,0 +1,14 @@
+{
+  "type": "liquid",
+  "color": "#3b2e18",
+  "flags": [
+    "viscous"
+  ],
+  "nfpa": {
+    "flame": 1,
+    "health": 1,
+    "react": 0
+  },
+  "symbol": "NONE",
+  "temperature": 20
+}

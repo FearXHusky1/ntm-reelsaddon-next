@@ -1,0 +1,30 @@
+{
+  "type": "hbm:assembly_machine",
+  "duration": 400,
+  "order": 1013,
+  "power": 5000,
+  "input_items": [
+    {
+      "count": 1,
+      "ingredient": "hbm:centrifuge_element"
+    },
+    {
+      "count": 1,
+      "ingredient": "hbm:motor_desh"
+    },
+    {
+      "count": 4,
+      "ingredient": "#c:ingots/technetium_99"
+    },
+    {
+      "count": 4,
+      "ingredient": "hbm:bottle_mercury"
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "reelsedition:fentrifuge_element"
+    }
+  ]
+}

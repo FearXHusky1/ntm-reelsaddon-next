@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "hbm:crater",
+    "hbm:crater_inner",
+    "hbm:crater_outer"
+  ],
+  "spawners": {
+    "type": "reelsedition:droid",
+    "maxCount": 1,
+    "minCount": 1,
+    "weight": 1
+  }
+}

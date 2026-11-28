@@ -1,0 +1,33 @@
+{
+  "hh": {
+    "sounds": [
+      "reelsedition:hh"
+    ]
+  },
+  "rusia": {
+    "sounds": [
+      {
+        "name": "reelsedition:rusia",
+        "stream": true
+      }
+    ]
+  },
+  "hwaa": {
+    "sounds": [
+      "reelsedition:hwaa"
+    ]
+  },
+  "hwaa_high": {
+    "sounds": [
+      "reelsedition:hwaa_high"
+    ]
+  },
+  "fentreactor": {
+    "sounds": [
+      {
+        "name": "reelsedition:fentreactor",
+        "stream": true
+      }
+    ]
+  }
+}

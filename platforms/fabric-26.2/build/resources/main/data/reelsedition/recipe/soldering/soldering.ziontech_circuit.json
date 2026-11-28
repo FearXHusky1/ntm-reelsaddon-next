@@ -1,0 +1,45 @@
+{
+  "type": "hbm:soldering",
+  "duration": 350,
+  "order": 1016,
+  "power": 5000,
+  "input_fluids": [
+    {
+      "type": "reelsedition:stem_cells",
+      "amount": 1000
+    }
+  ],
+  "input_items": [
+    {
+      "count": 16,
+      "ingredient": "hbm:circuit_chip"
+    },
+    {
+      "count": 32,
+      "ingredient": "hbm:circuit_capacitor"
+    },
+    {
+      "count": 4,
+      "ingredient": "hbm:circuit_chip_bismoid"
+    }
+  ],
+  "pcb": [
+    {
+      "count": 32,
+      "ingredient": "hbm:circuit_pcb"
+    },
+    {
+      "count": 2,
+      "ingredient": "#c:ingots/pvc"
+    }
+  ],
+  "solder": [
+    {
+      "count": 12,
+      "ingredient": "reelsedition:fent_laced_copper_wire"
+    }
+  ],
+  "output_items": [
+    "reelsedition:ziontech_circuit"
+  ]
+}

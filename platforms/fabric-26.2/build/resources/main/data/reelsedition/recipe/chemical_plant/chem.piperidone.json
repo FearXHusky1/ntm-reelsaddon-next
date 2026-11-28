@@ -1,0 +1,32 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 400,
+  "order": 1002,
+  "power": 15000,
+  "input_items": [
+    {
+      "count": 2,
+      "ingredient": "#c:ingots/aluminum"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:naphtha",
+      "amount": 500
+    },
+    {
+      "type": "hbm:hydrogen",
+      "amount": 250
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:piperidone",
+      "amount": 250
+    }
+  ]
+}

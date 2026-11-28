@@ -1,0 +1,24 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 200,
+  "order": 1009,
+  "power": 5000,
+  "input_items": [
+    {
+      "count": 1,
+      "ingredient": "reelsedition:fent_powder"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:fent",
+      "amount": 200
+    }
+  ]
+}

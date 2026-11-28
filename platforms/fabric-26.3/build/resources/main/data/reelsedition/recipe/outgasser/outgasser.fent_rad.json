@@ -1,0 +1,17 @@
+{
+  "type": "hbm:outgasser",
+  "duration": 2000,
+  "order": 1019,
+  "input_items": [
+    {
+      "count": 1,
+      "ingredient": "reelsedition:fent_powder"
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "reelsedition:fent_radioactive",
+      "amount": 100
+    }
+  ]
+}

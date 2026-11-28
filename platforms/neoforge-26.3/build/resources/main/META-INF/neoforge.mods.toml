@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[0,)"
+license = "GPL-3.0-only"
+
+[[mods]]
+modId = "reelsedition"
+version = "1.0.0+mc26.3"
+displayName = "Instagram Reels Edition"
+description = "The greatest NTM addon of all time, ported to 26.2 and 26.3."
+authors = "Gommer, FearXHusky1"
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.reelsedition]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.reelsedition]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.118,26.4)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.reelsedition]]
+modId = "hbm"
+type = "required"
+versionRange = "[1.0.5,)"
+ordering = "AFTER"
+side = "BOTH"

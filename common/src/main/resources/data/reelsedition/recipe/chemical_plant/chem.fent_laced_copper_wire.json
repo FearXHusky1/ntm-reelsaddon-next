@@ -1,0 +1,24 @@
+{
+  "type": "hbm:chemical_plant",
+  "duration": 20,
+  "order": 1008,
+  "power": 200,
+  "input_items": [
+    {
+      "count": 12,
+      "ingredient": "#c:fine_wires/copper"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "reelsedition:fent",
+      "amount": 50
+    }
+  ],
+  "output_items": [
+    {
+      "count": 12,
+      "id": "reelsedition:fent_laced_copper_wire"
+    }
+  ]
+}
